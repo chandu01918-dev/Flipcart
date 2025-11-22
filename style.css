@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100%;
+    overflow-x: hidden;
+}
+
+.header{
+    background-color: #2874f0;
+    padding: 10px 40px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* LOGO */
+.logo img{
+    width: 120px;
+}
+
+/* SEARCH BAR */
+.search-box{
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 3px;
+    padding: 6px 12px;
+    width: 500px;
+}
+
+.search-box input{
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 15px;
+}
+
+.search-box svg{
+    fill: gray;
+}
+
+/* RIGHT SECTION */
+.header-right{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: white;
+    margin-left: auto;
+}
+
+.login-btn{
+    background: white;
+    color: #2874f0;
+    border: none;
+    padding: 6px 20px;
+    border-radius: 3px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cart{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cart img{
+    width: 22px;
+    filter: invert(1);
+}
+.dropdown{
+    position: relative;
+    cursor: pointer;
+}
+.drop-btn{
+    color: white;
+}
+.content{
+    position: absolute;
+    display:none;
+    padding: 10px 0;
+    display:none;
+    width:200px;
+    background-color: white;
+    border-radius: 4px;
+    top: 30px;
+    left: 0;
+}
+.content a{
+    display: block;
+    padding: 10px 15px;
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+}
+.content a:hover{
+    background-color: #f2f2f2;
+
+}
+.dropdown:hover .content{
+    display: block;
+}
+
+.api {
+    width: 95%;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+
+
+.api > div {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.12);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.api > div:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+
+
+.api img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+.api img:hover {
+    transform: scale(1.15);            
+}
+
+.api h3 {
+    font-size: 16px;
+    font-weight: bold;
+    height: 45px;
+    overflow: hidden;
+}
+
+.api p {
+    font-size: 14px;
+    height: 55px;
+    overflow: hidden;
+}
+
+.api h5 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+/* FOOTER MAIN */
+.footer {
+  background-color: #172337;
+  color: white;
+  padding: 30px 0;
+  font-family: Arial, sans-serif;
+}
+
+/* MAIN CONTAINER */
+.footer-container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+.footer-info {
+  width: 45%;
+}
+
+.footer-info h2 {
+  font-size: 22px;
+  color: #ffe500;   /* Flipkart yellow */
+  margin-bottom: 10px;
+}
+
+.footer-info p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  margin-right: 10px;
+}
+
+/* RIGHT SIDE */
+.footer-logo {
+  width: 45%;
+  text-align: center;
+}
+
+.footer-logo img {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+.footer-logo h3 {
+  color: #ffe500;
+  font-size: 20px;
+}
+
+/* BOTTOM AREA */
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 10px;
+  font-size: 13px;
+  color: #cccccc;
+  border-top: 1px solid #334155;
+}
+
+
+
+
+
+@media (max-width: 600px) {
+
+    .header{
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .logo,.btn1,.btn2,.btn,h4 {
+        margin-left: 0;
+    }
+
+    .search-box {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .header-actions {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 1024px) {
+
+    .header{
+        flex-wrap: wrap;
+        justify-content: center;
+        height: auto;
+        gap: 14px;
+    }
+
+    .logo,.btn1,.btn2,.btn,h4 {
+        margin-left: 0;
+    }
+
+    .search-box {
+        width: 60%;
+    }
+
+    .header-actions {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+}
